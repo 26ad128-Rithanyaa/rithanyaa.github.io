@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rithanyaa S K | AI & Data Science Student</title>
+<meta name="description" content="Portfolio of Rithanyaa S K, B.Tech Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#ffffff;
+  --mist:#f1f6fd;
+  --line:#d9e4f4;
+  --blue:#1d5fd6;
+  --blue-deep:#0f3f9e;
+  --ink:#0f2a4a;
+  --muted:#556781;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Instrument Sans","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+header.nav{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.nav strong{font-family:var(--head);font-size:1.1rem}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:.95rem;flex-wrap:wrap}
+.nav ul a{color:var(--muted)}
+.nav ul a:hover{color:var(--blue);text-decoration:none}
+
+.hero{padding:72px 0 56px;background:linear-gradient(180deg,var(--mist),var(--white))}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.02em;max-width:14ch}
+.hero p.lead{margin-top:20px;max-width:56ch;color:var(--muted);font-size:1.12rem}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;border:2px solid var(--blue)}
+.btn.fill{background:var(--blue);color:#fff}
+.btn.fill:hover{background:var(--blue-deep);border-color:var(--blue-deep);text-decoration:none}
+.btn.line{color:var(--blue);background:#fff}
+.btn.line:hover{background:var(--mist);text-decoration:none}
+
+/* cable graphic (now inside the project card) */
+.cable{margin-top:18px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px 16px 6px;max-width:68ch}
+.cable svg{width:100%;height:auto;display:block}
+.cable figcaption{font-size:.9rem;color:var(--muted);padding:8px 0}
+.pulse{transform-origin:520px 70px;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.8}100%{transform:scale(2.4);opacity:0}}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+section.first{border-top:none}
+h2{font-family:var(--head);font-size:2rem;letter-spacing:-.01em;margin-bottom:22px}
+h3{font-family:var(--head);font-size:1.25rem;margin-bottom:6px}
+.sub{color:var(--muted);font-size:.95rem}
+
+.about p{max-width:64ch}
+
+.project{border-left:4px solid var(--blue);padding:4px 0 4px 20px;margin-bottom:34px;max-width:72ch}
+.project p{margin-top:8px}
+.tag{display:inline-block;background:var(--mist);color:var(--blue-deep);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.85rem;margin:10px 8px 0 0}
+
+.cert-link{display:inline-block;margin-top:14px;padding:7px 16px;border:2px solid var(--blue);border-radius:8px;font-weight:600;font-size:.92rem;color:var(--blue);background:#fff}
+.cert-link:hover{background:var(--mist);text-decoration:none}
+.cert-inline{margin-left:8px;font-weight:600;font-size:.9rem;white-space:nowrap}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:var(--mist);border:1px solid var(--line);padding:5px 14px;border-radius:8px;font-size:.95rem}
+.chip.main{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.edu .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.edu .row:last-child{border-bottom:none}
+.score{font-family:var(--head);font-weight:700;color:var(--blue);font-size:1.1rem}
+
+ul.plain{list-style:none}
+ul.plain li{padding:8px 0 8px 22px;position:relative}
+ul.plain li::before{content:"";position:absolute;left:0;top:18px;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px}
+
+.contact{background:var(--blue);color:#fff;border-top:none;padding:64px 0}
+.contact h2{color:#fff}
+.contact p{max-width:52ch;color:#dce8ff}
+.contact .links{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.contact .btn{background:#fff;color:var(--blue-deep);border-color:#fff}
+.contact .btn:hover{background:var(--mist);text-decoration:none}
+.contact :focus-visible{outline-color:#fff}
+footer{padding:22px 0;text-align:center;color:var(--muted);font-size:.9rem}
+
+@media (max-width:560px){
+  .nav ul{display:none}
+  .hero{padding-top:48px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pulse{animation:none;opacity:.4}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <strong>Rithanyaa S K</strong>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <h1>Rithanyaa S K</h1>
+    <p class="lead">B.Tech Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology. I write code in C, C++ and Python, and I like turning real-world problems into working software.</p>
+    <div class="btns">
+      <a class="btn fill" href="#projects">See my projects</a>
+      <a class="btn line" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</div>
+
+<section id="about" class="about first">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I'm an enthusiastic AI and Data Science student with a strong interest in software development and programming. I'm skilled in C, C++ and Python, and I enjoy learning new technologies and applying what I know to real-world problems.</p>
+    <p style="margin-top:12px">I'm looking for opportunities to build technical skills, gain practical experience, and contribute to a professional team.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects and hackathons</h2>
+
+    <article class="project">
+      <h3>Smart Underground Cable Fault Detection and Location System</h3>
+      <div class="sub">Fusion Hackathon</div>
+      <p>A system that detects a fault in an underground cable and finds where along the cable it happened, so repair teams know where to dig instead of searching the whole line.</p>
+
+      <figure class="cable">
+        <svg viewBox="0 0 760 130" role="img" aria-label="Diagram of an underground cable with a fault located along its length">
+          <rect x="0" y="0" width="760" height="130" fill="#f8fbff"/>
+          <line x1="0" y1="30" x2="760" y2="30" stroke="#d9e4f4" stroke-width="2"/>
+          <rect x="30" y="58" width="700" height="24" rx="12" fill="#dbe8fb" stroke="#1d5fd6" stroke-width="2"/>
+          <rect x="30" y="64" width="700" height="12" rx="6" fill="#1d5fd6" opacity=".25"/>
+          <circle cx="520" cy="70" r="14" class="pulse" fill="#1d5fd6"/>
+          <circle cx="520" cy="70" r="8" fill="#0f3f9e"/>
+          <line x1="30" y1="105" x2="520" y2="105" stroke="#0f2a4a" stroke-width="1.5"/>
+          <line x1="30" y1="99" x2="30" y2="111" stroke="#0f2a4a" stroke-width="1.5"/>
+          <line x1="520" y1="99" x2="520" y2="111" stroke="#0f2a4a" stroke-width="1.5"/>
+          <text x="275" y="123" text-anchor="middle" font-size="13" fill="#0f2a4a" font-family="Arial">distance to fault</text>
+          <text x="30" y="48" font-size="13" fill="#556781" font-family="Arial">source</text>
+          <text x="520" y="48" text-anchor="middle" font-size="13" fill="#0f3f9e" font-family="Arial" font-weight="bold">fault</text>
+        </svg>
+        <figcaption>Finding where an underground cable has failed.</figcaption>
+      </figure>
+
+      <span class="tag">Fault detection</span><span class="tag">Fault location</span><span class="tag">Hackathon</span>
+      <div><a class="cert-link" href="YOUR-FUSION-HACKATHON-CERTIFICATE-LINK" target="_blank" rel="noopener">View certificate</a></div>
+    </article>
+
+    <article class="project">
+      <h3>Smart Societal Problem</h3>
+      <div class="sub">Smart India Hackathon</div>
+      <p>Took part in Smart India Hackathon, working on a solution for a societal problem as a team.</p>
+      <span class="tag">Teamwork</span><span class="tag">Problem solving</span>
+      <div><a class="cert-link" href="YOUR-SIH-CERTIFICATE-LINK" target="_blank" rel="noopener">View certificate</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Programming</h3>
+        <div class="chips"><span class="chip main">Python</span><span class="chip main">C</span><span class="chip main">C++</span></div>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <div class="chips"><span class="chip">GitHub</span></div>
+      </div>
+      <div>
+        <h3>Soft skills</h3>
+        <div class="chips"><span class="chip">Communication</span><span class="chip">Problem solving</span><span class="chip">Teamwork</span><span class="chip">Quick learning</span><span class="chip">Time management</span></div>
+      </div>
+    </div>
+    <h3 style="margin-top:36px">Areas of interest</h3>
+    <div class="chips"><span class="chip">Software development</span><span class="chip">Programming</span><span class="chip">Artificial intelligence</span><span class="chip">Data science</span></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="row">
+        <div><h3>B.Tech Artificial Intelligence and Data Science</h3><div class="sub">KPR Institute of Engineering and Technology, Tamil Nadu, India</div></div>
+        <div class="score">2026 to present</div>
+      </div>
+      <div class="row">
+        <div><h3>Higher secondary (Class XII)</h3><div class="sub">CKK Girls Matric Higher Secondary School</div></div>
+        <div class="score">546/600 &nbsp;91.0%</div>
+      </div>
+      <div class="row">
+        <div><h3>Secondary (Class X)</h3><div class="sub">Bharathi Vidyalaya Matric Higher Secondary School</div></div>
+        <div class="score">474/500 &nbsp;94.8%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="wrap two">
+    <div>
+      <h2>Certifications</h2>
+      <ul class="plain">
+        <li>ADPP certification <a class="cert-inline" href="YOUR-ADPP-CERTIFICATE-LINK" target="_blank" rel="noopener">View certificate</a></li>
+        <li>Programming skills: C, C++, Python</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Achievements</h2>
+      <ul class="plain">
+        <li>2nd rank in Class XI, biology group</li>
+        <li>Runner-up in throwball</li>
+      </ul>
+      <h3 style="margin-top:28px">Languages</h3>
+      <div class="chips"><span class="chip">Tamil</span><span class="chip">English</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's connect</h2>
+    <p>Have an opportunity, a project idea or a question? Send me an email.</p>
+    <div class="links">
+      <a class="btn" href="mailto:rithanyaasathis@gmail.com">rithanyaasathis@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>&copy; 2026 Rithanyaa S K</footer>
+
+</body>
+</html>
